@@ -1,5 +1,5 @@
-"""Render the contribution heatmap (light and dark), the monthly two-panel chart
-and data/contributions.json from data/contributions.csv. Pure function of the CSV."""
+"""Render the contribution heatmap (light and dark) and the monthly two-panel chart
+from data/contributions.csv. Pure function of the CSV."""
 
 from __future__ import annotations
 
@@ -39,7 +39,6 @@ def summarize(days: dict[str, int]) -> dict:
         "as_of": max(days),
         "first_day": min(days),
         "lifetime": sum(days.values()),
-        "scope": "GitHub contribution calendar: public and private contributions, counts only",
         "by_year": by_year,
         "monthly": monthly,
     }

@@ -21,7 +21,6 @@ CHARTS = ROOT / "charts"
 README = ROOT / "README.md"
 LIFETIME_MD = ROOT / "LIFETIME.md"
 LIFETIME_JSON = ROOT / "data" / "lifetime.json"
-CONTRIBUTIONS_JSON = ROOT / "data" / "contributions.json"
 START, END = "<!-- stats:start -->", "<!-- stats:end -->"
 REPO = "https://github.com/TimeToBuildBob/stats"
 
@@ -316,7 +315,6 @@ def main() -> int:
     update_readme(readme_block(s))
     render_charts(s)
     if days := C.load():
-        write_if_changed(CONTRIBUTIONS_JSON, json.dumps(RC.summarize(days), indent=2) + "\n")
         for theme in RC.THEMES:
             write_if_changed(CHARTS / f"contributions_heatmap_{theme}.svg", RC.heatmap(days, theme))
         RC.monthly_chart(days)
