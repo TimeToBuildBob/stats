@@ -52,6 +52,12 @@ jobs:
             fi
             # rc=3: a frozen row would have changed; drift is logged, commit it, then fail.
             if [ "$rc" -ne 0 ] && [ "$rc" -ne 3 ]; then exit "$rc"; fi
+            # The calendar is a separate data set: if it fails, the ledger still updates, then the run fails.
+            crc=0
+            if [ "$EVENT" != "repository_dispatch" ]; then
+              python collect_contributions.py || crc=$?
+            fi
+            if [ "$rc" -eq 0 ]; then rc=$crc; fi
             python render.py
             if [ -z "$(git status --porcelain)" ]; then
               echo "No changes"

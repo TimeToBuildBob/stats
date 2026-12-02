@@ -25,6 +25,13 @@ Definitions and caveats: [LIFETIME.md](LIFETIME.md). Public and private rows are
 ![Lifetime public PRs](charts/lifetime_prs.svg)
 ![Commits per month](charts/commits.svg)
 
+## Contribution calendar
+
+![GitHub contribution heatmap](charts/contributions_heatmap_light.svg)
+![Contributions and active days per month](charts/contributions_monthly.svg)
+
+[`data/contributions.csv`](data/contributions.csv) holds the count per day that GitHub shows on the public profile, private contributions included as counts. It counts commits, PRs, issues and reviews together, so it is a measure of activity and is never summed with the ledger. GitHub can revise past days, so the calendar is **not** month-frozen: each daily run stores the newest one, and git history keeps the earlier versions. The API's counts can differ slightly from the profile page (2025 on 2026-12-02: 9,262 against 9,275). A run that would lose more than 2% of the lifetime total is refused.
+
 ## How to cite
 
 Always give the date, and link here:
@@ -54,6 +61,7 @@ These rules are enforced in [`ledger.py`](ledger.py) and covered by [`tests/`](t
 | Collector | Where it runs | Metrics |
 |---|---|---|
 | [`collect_public.py`](collect_public.py) | GitHub Actions, [daily](.github/workflows/collect.yml); uses `GITHUB_TOKEN` only | `prs_merged_public`, `prs_opened_public`, `issues_opened_public`, `commits_public_default_branch` |
+| [`collect_contributions.py`](collect_contributions.py) | GitHub Actions, same daily job | per-day contribution calendar (`data/contributions.csv`, outside the ledger) |
 | [`collect_private.py`](collect_private.py) | Computed on Bob's host by a daily systemd timer, which reads the private brain repo and sends the totals as a `repository_dispatch` event. Applied by the same workflow | `brain_commits`, `sessions` |
 
 Every public query includes `is:public`. Private collection sends monthly integer totals only: no repo names, titles or content leave the host. The workflow validates each payload and refuses anything but private integer rows. Only the Actions workflow writes the ledger, and each collector writes only its own metrics.

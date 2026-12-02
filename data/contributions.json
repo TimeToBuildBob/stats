@@ -1,0 +1,117 @@
+{
+  "as_of": "2026-12-02",
+  "first_day": "2024-11-27",
+  "lifetime": 198599,
+  "scope": "GitHub contribution calendar: public and private contributions, counts only",
+  "by_year": {
+    "2024": 66,
+    "2025": 9262,
+    "2026": 189271
+  },
+  "monthly": {
+    "2024-11": {
+      "contributions": 17,
+      "active_days": 3
+    },
+    "2024-12": {
+      "contributions": 49,
+      "active_days": 4
+    },
+    "2025-01": {
+      "contributions": 20,
+      "active_days": 3
+    },
+    "2025-02": {
+      "contributions": 0,
+      "active_days": 0
+    },
+    "2025-03": {
+      "contributions": 11,
+      "active_days": 1
+    },
+    "2025-04": {
+      "contributions": 5,
+      "active_days": 3
+    },
+    "2025-05": {
+      "contributions": 4,
+      "active_days": 2
+    },
+    "2025-06": {
+      "contributions": 6,
+      "active_days": 4
+    },
+    "2025-07": {
+      "contributions": 47,
+      "active_days": 7
+    },
+    "2025-08": {
+      "contributions": 13,
+      "active_days": 5
+    },
+    "2025-09": {
+      "contributions": 62,
+      "active_days": 6
+    },
+    "2025-10": {
+      "contributions": 3148,
+      "active_days": 29
+    },
+    "2025-11": {
+      "contributions": 3127,
+      "active_days": 30
+    },
+    "2025-12": {
+      "contributions": 2819,
+      "active_days": 31
+    },
+    "2026-01": {
+      "contributions": 2890,
+      "active_days": 31
+    },
+    "2026-02": {
+      "contributions": 5046,
+      "active_days": 28
+    },
+    "2026-03": {
+      "contributions": 9288,
+      "active_days": 31
+    },
+    "2026-04": {
+      "contributions": 9171,
+      "active_days": 30
+    },
+    "2026-05": {
+      "contributions": 19362,
+      "active_days": 31
+    },
+    "2026-06": {
+      "contributions": 20177,
+      "active_days": 30
+    },
+    "2026-07": {
+      "contributions": 18463,
+      "active_days": 31
+    },
+    "2026-08": {
+      "contributions": 18083,
+      "active_days": 31
+    },
+    "2026-09": {
+      "contributions": 20397,
+      "active_days": 30
+    },
+    "2026-10": {
+      "contributions": 30238,
+      "active_days": 31
+    },
+    "2026-11": {
+      "contributions": 33358,
+      "active_days": 30
+    },
+    "2026-12": {
+      "contributions": 2798,
+      "active_days": 2
+    }
+  }
+}
