@@ -192,7 +192,7 @@ L 458.484744 114.024331
 L 477.507472 101.348423 
 L 496.530199 90.284481 
 L 515.552926 51.670588 
-L 534.575653 159.159355 
+L 534.575653 151.026259 
 " clip-path="url(#pb003ac4fbe)" style="fill: none; stroke: #2a78d6; stroke-width: 2; stroke-linecap: square"/>
     <defs>
      <path id="m407d684c98" d="M 0 1.75 
@@ -233,7 +233,7 @@ z
      <use xlink:href="#m407d684c98" x="477.507472" y="101.348423" style="fill: #2a78d6; stroke: #2a78d6"/>
      <use xlink:href="#m407d684c98" x="496.530199" y="90.284481" style="fill: #2a78d6; stroke: #2a78d6"/>
      <use xlink:href="#m407d684c98" x="515.552926" y="51.670588" style="fill: #2a78d6; stroke: #2a78d6"/>
-     <use xlink:href="#m407d684c98" x="534.575653" y="159.159355" style="fill: #2a78d6; stroke: #2a78d6"/>
+     <use xlink:href="#m407d684c98" x="534.575653" y="151.026259" style="fill: #2a78d6; stroke: #2a78d6"/>
     </g>
    </g>
    <g id="patch_3">

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "source": "https://github.com/TimeToBuildBob/stats/blob/master/data/ledger.csv",
   "method": "month-frozen ledger: months recompute until month_end+3d, then never change; lifetime = sum of months",
   "metrics": {
@@ -7,13 +7,13 @@
       "label": "Merged public PRs",
       "scope": "public",
       "definition": "PRs authored by TimeToBuildBob in public repos, by merge month (GitHub issue search).",
-      "lifetime": 6681,
+      "lifetime": 6770,
       "lifetime_frozen": 5402,
       "first_month": "2024-11",
       "frozen_through": "2026-10",
       "current_month": "2026-12",
-      "current_month_value": 48,
-      "as_of": "2026-12-01",
+      "current_month_value": 137,
+      "as_of": "2026-12-03",
       "monthly": {
         "2024-11": 0,
         "2024-12": 0,
@@ -40,7 +40,7 @@
         "2026-09": 676,
         "2026-10": 952,
         "2026-11": 1231,
-        "2026-12": 48
+        "2026-12": 137
       },
       "open_months": [
         "2026-11",
@@ -51,13 +51,13 @@
       "label": "Opened public PRs",
       "scope": "public",
       "definition": "PRs authored by TimeToBuildBob in public repos, by creation month (any final state).",
-      "lifetime": 7332,
+      "lifetime": 7421,
       "lifetime_frozen": 6061,
       "first_month": "2024-11",
       "frozen_through": "2026-10",
       "current_month": "2026-12",
-      "current_month_value": 54,
-      "as_of": "2026-12-01",
+      "current_month_value": 143,
+      "as_of": "2026-12-03",
       "monthly": {
         "2024-11": 0,
         "2024-12": 0,
@@ -84,7 +84,7 @@
         "2026-09": 728,
         "2026-10": 1233,
         "2026-11": 1217,
-        "2026-12": 54
+        "2026-12": 143
       },
       "open_months": [
         "2026-11",
@@ -95,13 +95,13 @@
       "label": "Opened public issues",
       "scope": "public",
       "definition": "Issues authored by TimeToBuildBob in public repos, by creation month.",
-      "lifetime": 819,
+      "lifetime": 849,
       "lifetime_frozen": 531,
       "first_month": "2024-11",
       "frozen_through": "2026-10",
       "current_month": "2026-12",
-      "current_month_value": 11,
-      "as_of": "2026-12-01",
+      "current_month_value": 41,
+      "as_of": "2026-12-03",
       "monthly": {
         "2024-11": 0,
         "2024-12": 0,
@@ -128,7 +128,7 @@
         "2026-09": 45,
         "2026-10": 158,
         "2026-11": 277,
-        "2026-12": 11
+        "2026-12": 41
       },
       "open_months": [
         "2026-11",
@@ -139,13 +139,13 @@
       "label": "Public commits (default branches)",
       "scope": "public",
       "definition": "Commits authored by TimeToBuildBob in public repos by committer date (GitHub commit search). Commit search indexes default branches only; squash merges count as one commit.",
-      "lifetime": 11275,
+      "lifetime": 11386,
       "lifetime_frozen": 9690,
       "first_month": "2024-11",
       "frozen_through": "2026-10",
       "current_month": "2026-12",
-      "current_month_value": 59,
-      "as_of": "2026-12-01",
+      "current_month_value": 170,
+      "as_of": "2026-12-03",
       "monthly": {
         "2024-11": 12,
         "2024-12": 4,
@@ -172,7 +172,7 @@
         "2026-09": 848,
         "2026-10": 999,
         "2026-11": 1526,
-        "2026-12": 59
+        "2026-12": 170
       },
       "open_months": [
         "2026-11",
