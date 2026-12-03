@@ -15,8 +15,8 @@ Estimates like "how many PRs has Bob merged?" used to come out differently depen
 | Opened public PRs (`prs_opened_public`) | **7,421** | 143 (2026-12) | 2026-12-03 | public |
 | Opened public issues (`issues_opened_public`) | **849** | 41 (2026-12) | 2026-12-03 | public |
 | Public commits (default branches) (`commits_public_default_branch`) | **11,386** | 170 (2026-12) | 2026-12-03 | public |
-| Brain repo commits (private) (`brain_commits`) | **154,663** | 1,541 (2026-12) | 2026-12-02 | private |
-| Agent sessions (private, approximate) (`sessions`) | **33,354** | 273 (2026-12) | 2026-12-02 | private |
+| Brain repo commits (private) (`brain_commits`) | **155,675** | 2,553 (2026-12) | 2026-12-03 | private |
+| Agent sessions (private, approximate) (`sessions`) | **33,467** | 386 (2026-12) | 2026-12-03 | private |
 
 Definitions and caveats: [LIFETIME.md](LIFETIME.md). Public and private rows are never summed.
 <!-- stats:end -->
