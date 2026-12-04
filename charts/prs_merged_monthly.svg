@@ -396,13 +396,13 @@ L 517.24554 226.814125
 L 517.24554 47.294125 
 L 502.407812 47.294125 
 z
-" clip-path="url(#p2cc6f22aff)" style="fill: url(#h6089867b84); opacity: 0.45; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#p2cc6f22aff)" style="fill: #2a78d6; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_28">
     <path d="M 521.43054 226.814125 
 L 536.268267 226.814125 
-L 536.268267 206.835051 
-L 521.43054 206.835051 
+L 536.268267 194.730941 
+L 521.43054 194.730941 
 z
 " clip-path="url(#p2cc6f22aff)" style="fill: url(#h6089867b84); opacity: 0.45; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
@@ -412,13 +412,13 @@ L 542.165313 226.814125
 " style="fill: none; stroke: #e4e3df; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_16">
-    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0b0b0b" x="509.826676" y="44.294125" transform="rotate(-0 509.826676 44.294125)">1,231 (open)</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0b0b0b" x="509.826676" y="44.294125" transform="rotate(-0 509.826676 44.294125)">1,231</text>
    </g>
    <g id="text_17">
-    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0b0b0b" x="528.849403" y="203.835051" transform="rotate(-0 528.849403 203.835051)">137 (open)</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0b0b0b" x="528.849403" y="191.730941" transform="rotate(-0 528.849403 191.730941)">220 (open)</text>
    </g>
    <g id="text_18">
-    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52514e" x="39.965313" y="30.621253" transform="rotate(-0 39.965313 30.621253)">TimeToBuildBob · hatched = open month, still recomputed · as of 2026-12-03</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52514e" x="39.965313" y="30.621253" transform="rotate(-0 39.965313 30.621253)">TimeToBuildBob · hatched = open month, still recomputed · as of 2026-12-04</text>
    </g>
    <g id="text_19">
     <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="39.965313" y="16.318125" transform="rotate(-0 39.965313 16.318125)">Merged public PRs per month</text>
