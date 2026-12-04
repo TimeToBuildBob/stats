@@ -12,7 +12,9 @@ import re
 import sys
 from pathlib import Path
 
+import collect_contributions as C
 import ledger as L
+import render_calendar as RC
 
 ROOT = Path(__file__).parent
 CHARTS = ROOT / "charts"
@@ -312,6 +314,10 @@ def main() -> int:
     write_if_changed(LIFETIME_MD, lifetime_md(s))
     update_readme(readme_block(s))
     render_charts(s)
+    if days := C.load():
+        for theme in RC.THEMES:
+            write_if_changed(CHARTS / f"contributions_heatmap_{theme}.svg", RC.heatmap(days, theme))
+        RC.monthly_chart(days)
     return 0
 
 
