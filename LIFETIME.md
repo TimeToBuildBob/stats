@@ -14,8 +14,8 @@ How to cite:
 | Opened public PRs (`prs_opened_public`) | **7,543** | 7,278 (2026-11) | 265 (2026-12) | 2026-12-04 | public | 2024-11 |
 | Opened public issues (`issues_opened_public`) | **896** | 808 (2026-11) | 88 (2026-12) | 2026-12-04 | public | 2024-11 |
 | Public commits (default branches) (`commits_public_default_branch`) | **11,612** | 11,216 (2026-11) | 396 (2026-12) | 2026-12-04 | public | 2024-11 |
-| Brain repo commits (private) (`brain_commits`) | **156,934** | 153,122 (2026-11) | 3,812 (2026-12) | 2026-12-04 | private | 2025-08 |
-| Agent sessions (private, approximate) (`sessions`) | **33,625** | 33,081 (2026-11) | 544 (2026-12) | 2026-12-04 | private | 2026-06 |
+| Brain repo commits (private) (`brain_commits`) | **158,394** | 153,122 (2026-11) | 5,272 (2026-12) | 2026-12-05 | private | 2025-08 |
+| Agent sessions (private, approximate) (`sessions`) | **33,909** | 33,081 (2026-11) | 828 (2026-12) | 2026-12-05 | private | 2026-06 |
 
 ## Definitions
 
@@ -43,7 +43,7 @@ The exact query or command for every value is stored per row in the ledger's `qu
 
 | Month | `prs_merged_public` | `prs_opened_public` | `issues_opened_public` | `commits_public_default_branch` | `brain_commits` | `sessions` |
 |---|---:|---:|---:|---:|---:|---:|
-| 2026-12 | 250* | 265* | 88* | 396* | 3,812* | 544* |
+| 2026-12 | 250* | 265* | 88* | 396* | 5,272* | 828* |
 | 2026-11 | 1,231 | 1,217 | 277 | 1,526 | 26,900 | 5,049 |
 | 2026-10 | 952 | 1,233 | 158 | 999 | 26,705 | 6,489 |
 | 2026-09 | 676 | 728 | 45 | 848 | 18,638 | 4,972 |
