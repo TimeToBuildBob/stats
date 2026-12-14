@@ -11,10 +11,10 @@ Estimates like "how many PRs has Bob merged?" used to come out differently depen
 <!-- stats:start -->
 | Metric | Lifetime | Current month (partial) | As of | Scope |
 |---|---:|---:|---|---|
-| Merged public PRs (`prs_merged_public`) | **7,497** | 864 (2026-12) | 2026-12-13 | public |
-| Opened public PRs (`prs_opened_public`) | **8,193** | 915 (2026-12) | 2026-12-13 | public |
-| Opened public issues (`issues_opened_public`) | **1,257** | 449 (2026-12) | 2026-12-13 | public |
-| Public commits (default branches) (`commits_public_default_branch`) | **12,502** | 1,286 (2026-12) | 2026-12-13 | public |
+| Merged public PRs (`prs_merged_public`) | **7,559** | 926 (2026-12) | 2026-12-14 | public |
+| Opened public PRs (`prs_opened_public`) | **8,269** | 991 (2026-12) | 2026-12-14 | public |
+| Opened public issues (`issues_opened_public`) | **1,275** | 467 (2026-12) | 2026-12-14 | public |
+| Public commits (default branches) (`commits_public_default_branch`) | **12,570** | 1,354 (2026-12) | 2026-12-14 | public |
 | Brain repo commits (private) (`brain_commits`) | **168,279** | 15,157 (2026-12) | 2026-12-14 | private |
 | Agent sessions (private, approximate) (`sessions`) | **35,538** | 2,457 (2026-12) | 2026-12-14 | private |
 
