@@ -55,7 +55,52 @@ def test_heatmap_has_one_cell_per_day_since_birth(theme):
     last = dt.date.fromisoformat(max(days))
     assert svg.count("<rect") == (last - RC.BORN).days + 1 + len(RC.LEVEL_LABELS)
     assert svg.count("before the GitHub account existed") == 13
-    assert "born 2024-11-14" in svg and "autonomy 2025-09-01" in svg
+    assert "born 2024-11-14" in svg and "always on 2025-09-01" in svg
+    assert "human-authored" not in svg  # no human series given, no legend for it
+
+
+@pytest.mark.parametrize("theme", RC.THEMES)
+def test_human_commits_are_a_separate_series(theme):
+    days = {str(dt.date(2024, 11, 27) + dt.timedelta(days=i)): 2 for i in range(400)}
+    human = {"2024-11-14": (2, 0), "2024-12-05": (40, 12)}
+    svg = RC.heatmap(days, theme, human)
+    assert svg == RC.heatmap(days, theme, human)  # pure
+    # Bob's total is unchanged; the human counts only appear in tooltips.
+    assert "800 contributions" in svg.split("</text>")[0]
+    assert "2024-11-14: before the GitHub account existed; 2 commits by Erik" in svg
+    assert "2 on 2024-12-05; 40 commits by Erik in Bob's brain repo, 12 made with Bob" in svg
+    t = RC.THEMES[theme]["human"]
+    assert svg.count(f'fill="{t[0]}">') == 1 and svg.count(f'fill="{t[3]}">') == 1
+    assert "human-authored:" in svg and "not in the total" in svg
+    assert "own schedule 2025-10-03" in svg
+
+
+def test_human_levels():
+    assert [RC.human_level(n) for n in (1, 2, 3, 9, 10, 30, 99)] == [1, 1, 2, 2, 3, 4, 4]
+
+
+def test_collect_human_counts_erik_commits_and_bob_trailers(tmp_path, monkeypatch):
+    import subprocess
+
+    import collect_human as H
+
+    def commit(author, date, msg):
+        env = {"GIT_AUTHOR_DATE": date, "GIT_COMMITTER_DATE": date, "HOME": str(tmp_path)}
+        subprocess.run(["git", "-C", str(tmp_path), "-c", "user.name=x", "-c", "user.email=x@x",
+                        "commit", "-q", "--allow-empty", f"--author={author}", "-m", msg],
+                       check=True, env={**__import__("os").environ, **env})
+
+    subprocess.run(["git", "init", "-q", "-b", "master", str(tmp_path)], check=True)
+    erik = "Erik Bjäreholt <erik@example.org>"
+    commit(erik, "2024-11-13T12:00:00Z", "before the window")
+    commit(erik, "2024-11-14T23:30:00-02:00", "UTC day is the 15th")
+    # Two trailers: the joined value holds \x1e, which str.splitlines() would split on.
+    commit(erik, "2025-05-28T10:00:00Z", "x\n\nCo-authored-by: filip <f@x>\nCo-authored-by: Bob <bob@x>")
+    commit("Bob <bob@x>", "2025-05-28T11:00:00Z", "Bob's own")
+    commit(erik, "2025-10-01T00:00:00Z", "after the window")
+    assert H.count(tmp_path) == {"2024-11-15": (1, 0), "2025-05-28": (1, 1)}
+    H.save(H.count(tmp_path), tmp_path / "h.csv")
+    assert H.load(tmp_path / "h.csv") == {"2024-11-15": (1, 0), "2025-05-28": (1, 1)}
 
 
 def test_levels():
