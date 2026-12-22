@@ -80,17 +80,25 @@ def test_human_levels():
 
 
 def test_collect_human_counts_erik_commits_and_bob_trailers(tmp_path, monkeypatch):
+    import os
     import subprocess
 
     import collect_human as H
 
-    def commit(author, date, msg):
-        env = {"GIT_AUTHOR_DATE": date, "GIT_COMMITTER_DATE": date, "HOME": str(tmp_path)}
-        subprocess.run(["git", "-C", str(tmp_path), "-c", "user.name=x", "-c", "user.email=x@x",
-                        "commit", "-q", "--allow-empty", f"--author={author}", "-m", msg],
-                       check=True, env={**__import__("os").environ, **env})
+    # Isolate every git call (including H.count) from the machine's config, hooks and repo env.
+    for var in ("GIT_DIR", "GIT_WORK_TREE", "GIT_INDEX_FILE", "GIT_CONFIG", "GIT_CONFIG_PARAMETERS"):
+        monkeypatch.delenv(var, raising=False)
+    monkeypatch.setenv("HOME", str(tmp_path))
+    monkeypatch.setenv("GIT_CONFIG_GLOBAL", "/dev/null")
+    monkeypatch.setenv("GIT_CONFIG_NOSYSTEM", "1")
 
-    subprocess.run(["git", "init", "-q", "-b", "master", str(tmp_path)], check=True)
+    def commit(author, date, msg):
+        subprocess.run(["git", "-C", str(tmp_path), "-c", "user.name=x", "-c", "user.email=x@x",
+                        "-c", "commit.gpgsign=false", "commit", "-q", "--no-verify", "--allow-empty",
+                        f"--author={author}", "-m", msg],
+                       check=True, env={**os.environ, "GIT_AUTHOR_DATE": date, "GIT_COMMITTER_DATE": date})
+
+    subprocess.run(["git", "init", "-q", "--template=", "-b", "master", str(tmp_path)], check=True)
     erik = "Erik Bjäreholt <erik@example.org>"
     commit(erik, "2024-11-13T12:00:00Z", "before the window")
     commit(erik, "2024-11-14T23:30:00-02:00", "UTC day is the 15th")
