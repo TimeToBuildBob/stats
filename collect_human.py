@@ -11,7 +11,9 @@ the host: no messages, hashes or paths. The window ends when Bob had taken over
 rerun reproduces the file byte for byte.
 
 Columns: date,commits,with_bob. ``with_bob`` is the subset of ``commits`` that
-carries a ``Co-authored-by: Bob`` trailer (made together).
+carries a ``Co-authored-by`` trailer with Bob's commit address (made together).
+The match is on the address, not the name, so another co-author called Bob
+is never counted.
 """
 
 from __future__ import annotations
@@ -29,6 +31,7 @@ ERIK_AUTHOR_REGEX = "^Erik Bj"
 FIRST_DAY = dt.date(2024, 11, 14)  # Bob's first commit
 LAST_DAY = dt.date(2025, 9, 30)  # Bob had taken over; later commits are not "early"
 BRAIN_REF = "master"
+BOB_EMAIL = "<bob@superuserlabs.org>"  # every Bob trailer in the window uses it
 
 
 def count(brain: Path) -> dict[str, tuple[int, int]]:
@@ -51,7 +54,7 @@ def count(brain: Path) -> dict[str, tuple[int, int]]:
             continue
         d = days.setdefault(day, [0, 0])
         d[0] += 1
-        d[1] += any(t.strip().startswith("Bob ") for t in trailers.split("\x1e"))
+        d[1] += any(t.strip().lower().endswith(BOB_EMAIL) for t in trailers.split("\x1e"))
     return {day: (c, b) for day, (c, b) in sorted(days.items())}
 
 

@@ -103,12 +103,14 @@ def test_collect_human_counts_erik_commits_and_bob_trailers(tmp_path, monkeypatc
     commit(erik, "2024-11-13T12:00:00Z", "before the window")
     commit(erik, "2024-11-14T23:30:00-02:00", "UTC day is the 15th")
     # Two trailers: the joined value holds \x1e, which str.splitlines() would split on.
-    commit(erik, "2025-05-28T10:00:00Z", "x\n\nCo-authored-by: filip <f@x>\nCo-authored-by: Bob <bob@x>")
-    commit("Bob <bob@x>", "2025-05-28T11:00:00Z", "Bob's own")
+    commit(erik, "2025-05-28T10:00:00Z", "x\n\nCo-authored-by: filip <f@x>\nCo-authored-by: Bob <bob@superuserlabs.org>")
+    # Another co-author named Bob is not the agent.
+    commit(erik, "2025-05-28T10:30:00Z", "y\n\nCo-authored-by: Bob Smith <bob@corp.example>")
+    commit("Bob <bob@superuserlabs.org>", "2025-05-28T11:00:00Z", "Bob's own")
     commit(erik, "2025-10-01T00:00:00Z", "after the window")
-    assert H.count(tmp_path) == {"2024-11-15": (1, 0), "2025-05-28": (1, 1)}
+    assert H.count(tmp_path) == {"2024-11-15": (1, 0), "2025-05-28": (2, 1)}
     H.save(H.count(tmp_path), tmp_path / "h.csv")
-    assert H.load(tmp_path / "h.csv") == {"2024-11-15": (1, 0), "2025-05-28": (1, 1)}
+    assert H.load(tmp_path / "h.csv") == {"2024-11-15": (1, 0), "2025-05-28": (2, 1)}
 
 
 def test_levels():
