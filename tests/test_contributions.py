@@ -73,6 +73,11 @@ def test_human_commits_are_a_separate_series(theme):
     assert svg.count(f'fill="{t[0]}">') == 1 and svg.count(f'fill="{t[3]}">') == 1
     assert "human-authored:" in svg and "not in the total" in svg
     assert "own schedule 2025-10-03" in svg
+    # The marker outline is drawn again over the half-cell; an unmarked cell is not.
+    born, plain = (svg.index(f'fill="{t[n]}">') for n in (0, 3))
+    outline = f'fill="none" stroke="{RC.THEMES[theme]["mark"]}" stroke-width="2" pointer-events="none"/>'
+    assert svg.count('pointer-events="none"') == 1
+    assert born < svg.index(outline) < plain
 
 
 def test_human_levels():

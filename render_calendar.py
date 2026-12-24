@@ -61,6 +61,15 @@ def _pos(day: dt.date, top: int) -> tuple[int, int]:
     return LEFT + week * PITCH, top + (day.isoweekday() % 7) * PITCH
 
 
+def _lower_right(x: float, y: float) -> str:
+    """Path for the lower-right half of a cell, following its rounded (rx=2) corners."""
+    r, b = x + CELL, y + CELL
+    return (
+        f"M{r - 0.6:g} {y + 0.6:g}A2 2 0 0 1 {r:g} {y + 2:g}V{b - 2:g}A2 2 0 0 1 {r - 2:g} {b:g}"
+        f"H{x + 2:g}A2 2 0 0 1 {x + 0.6:g} {b - 0.6:g}Z"
+    )
+
+
 def heatmap(days: dict[str, int], theme: str, human: dict[str, tuple[int, int]] | None = None) -> str:
     """``human`` is Erik's per-day (commits, with_bob) in the brain repo: drawn as the
     lower-right half of a cell in its own colour, and never added to any total."""
@@ -109,9 +118,14 @@ def heatmap(days: dict[str, int], theme: str, human: dict[str, tuple[int, int]] 
             )
             if h:
                 out.append(
-                    f'<path d="M{x + CELL} {y}V{y + CELL}H{x}Z" fill="{t["human"][human_level(h) - 1]}">'
+                    f'<path d="{_lower_right(x, y)}" fill="{t["human"][human_level(h) - 1]}">'
                     f"<title>{label}</title></path>"
                 )
+                if mark:  # again, on top: the half-cell covers the inner half of the outline
+                    out.append(
+                        f'<rect x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="2" fill="none"{mark} '
+                        'pointer-events="none"/>'
+                    )
             day += dt.timedelta(days=1)
         for event, text, anchor in EVENTS:
             if event.year == year:

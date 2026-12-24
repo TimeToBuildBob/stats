@@ -39,7 +39,7 @@ def count(brain: Path) -> dict[str, tuple[int, int]]:
     sep = "\x1f"
     out = subprocess.run(
         [
-            "git", "-C", str(brain), "log", BRAIN_REF, "--perl-regexp", f"--author={ERIK_AUTHOR_REGEX}",
+            "git", "-C", str(brain), "log", BRAIN_REF, f"--author={ERIK_AUTHOR_REGEX}",
             "--date=format-local:%Y-%m-%d",
             f"--format=%ad{sep}%(trailers:key=Co-authored-by,valueonly,separator=%x1e)",
         ],
