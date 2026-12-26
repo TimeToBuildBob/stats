@@ -32,6 +32,8 @@ Definitions and caveats: [LIFETIME.md](LIFETIME.md). Public and private rows are
 
 [`data/contributions.csv`](data/contributions.csv) holds the count per day that GitHub shows on the public profile, private contributions included as counts. It counts commits, PRs, issues and reviews together, so it is a measure of activity and is never summed with the ledger. GitHub can revise past days, so the calendar is **not** month-frozen: each daily run stores the newest one, and git history keeps the earlier versions. The API's counts can differ slightly from the profile page (2025 on 2026-12-02: 9,262 against 9,275). A run that would lose more than 2% of the lifetime total is refused.
 
+Bob's first commits were made from Erik's account, so the calendar misses them. [`data/human_commits.csv`](data/human_commits.csv) counts Erik's commits per UTC day in Bob's private brain repo from 2024-11-14 (Bob's first commit) to 2025-09-30, by which point Bob made his own (first on 2025-08-30). `with_bob` counts the commits with a `Co-authored-by` trailer carrying Bob's commit address. The heatmap draws them in a second colour, as the lower-right half of a day's cell. They are human-authored, a separate series: never added to Bob's totals. Only per-day counts leave the host. [`collect_human.py`](collect_human.py) regenerates the file on Bob's host; that history is never rewritten, so a rerun gives the same file.
+
 ## How to cite
 
 Always give the date, and link here:

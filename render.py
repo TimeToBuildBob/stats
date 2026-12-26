@@ -13,6 +13,7 @@ import sys
 from pathlib import Path
 
 import collect_contributions as C
+import collect_human as H
 import ledger as L
 import render_calendar as RC
 
@@ -316,7 +317,7 @@ def main() -> int:
     render_charts(s)
     if days := C.load():
         for theme in RC.THEMES:
-            write_if_changed(CHARTS / f"contributions_heatmap_{theme}.svg", RC.heatmap(days, theme))
+            write_if_changed(CHARTS / f"contributions_heatmap_{theme}.svg", RC.heatmap(days, theme, H.load()))
         RC.monthly_chart(days)
     return 0
 
