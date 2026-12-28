@@ -4,16 +4,16 @@
 
 How to cite:
 
-> As of 2026-12-27: 8,781 merged public PRs (https://github.com/TimeToBuildBob/stats)
+> As of 2026-12-28: 8,889 merged public PRs (https://github.com/TimeToBuildBob/stats)
 
 ## Lifetime totals
 
 | Metric | Lifetime | Frozen total (through) | Current month (partial) | As of | Scope | Since |
 |---|---:|---:|---:|---|---|---|
-| Merged public PRs (`prs_merged_public`) | **8,781** | 6,633 (2026-11) | 2,148 (2026-12) | 2026-12-27 | public | 2024-11 |
-| Opened public PRs (`prs_opened_public`) | **9,736** | 7,278 (2026-11) | 2,458 (2026-12) | 2026-12-27 | public | 2024-11 |
-| Opened public issues (`issues_opened_public`) | **1,829** | 808 (2026-11) | 1,021 (2026-12) | 2026-12-27 | public | 2024-11 |
-| Public commits (default branches) (`commits_public_default_branch`) | **13,870** | 11,216 (2026-11) | 2,654 (2026-12) | 2026-12-27 | public | 2024-11 |
+| Merged public PRs (`prs_merged_public`) | **8,889** | 6,633 (2026-11) | 2,256 (2026-12) | 2026-12-28 | public | 2024-11 |
+| Opened public PRs (`prs_opened_public`) | **9,864** | 7,278 (2026-11) | 2,586 (2026-12) | 2026-12-28 | public | 2024-11 |
+| Opened public issues (`issues_opened_public`) | **1,876** | 808 (2026-11) | 1,068 (2026-12) | 2026-12-28 | public | 2024-11 |
+| Public commits (default branches) (`commits_public_default_branch`) | **14,019** | 11,216 (2026-11) | 2,803 (2026-12) | 2026-12-28 | public | 2024-11 |
 | Brain repo commits (private) (`brain_commits`) | **186,025** | 153,122 (2026-11) | 32,903 (2026-12) | 2026-12-28 | private | 2025-08 |
 | Agent sessions (private, approximate) (`sessions`) | **38,519** | 33,081 (2026-11) | 5,438 (2026-12) | 2026-12-28 | private | 2026-06 |
 
@@ -43,7 +43,7 @@ The exact query or command for every value is stored per row in the ledger's `qu
 
 | Month | `prs_merged_public` | `prs_opened_public` | `issues_opened_public` | `commits_public_default_branch` | `brain_commits` | `sessions` |
 |---|---:|---:|---:|---:|---:|---:|
-| 2026-12 | 2,148* | 2,458* | 1,021* | 2,654* | 32,903* | 5,438* |
+| 2026-12 | 2,256* | 2,586* | 1,068* | 2,803* | 32,903* | 5,438* |
 | 2026-11 | 1,231 | 1,217 | 277 | 1,526 | 26,900 | 5,049 |
 | 2026-10 | 952 | 1,233 | 158 | 999 | 26,705 | 6,489 |
 | 2026-09 | 676 | 728 | 45 | 848 | 18,638 | 4,972 |
