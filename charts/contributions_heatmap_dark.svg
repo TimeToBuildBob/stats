@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 514" role="img" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10">
-<title>521,295 GitHub contributions by TimeToBuildBob, 2024-11-27 to 2026-12-31</title>
-<text x="2" y="17" font-size="16" font-weight="bold" fill="#f2f2f2">521,295 contributions</text>
-<text x="2" y="34" fill="#b4b4b0">GitHub contribution calendar, private contributions included as counts · 2024-11-27 to 2026-12-31 UTC · last day partial</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 656" role="img" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10">
+<title>522,107 GitHub contributions by TimeToBuildBob, 2024-11-27 to 2027-01-01</title>
+<text x="2" y="17" font-size="16" font-weight="bold" fill="#f2f2f2">522,107 contributions</text>
+<text x="2" y="34" fill="#b4b4b0">GitHub contribution calendar, private contributions included as counts · 2024-11-27 to 2027-01-01 UTC · last day partial</text>
 <text x="2" y="60" fill="#f2f2f2"><tspan font-weight="bold">2024</tspan> · 214</text>
 <text x="587" y="72" fill="#b4b4b0">Nov</text>
 <rect x="587" y="128" width="11" height="11" rx="2" fill="none" stroke="#f18a59" stroke-width="2"><title>2024-11-14: before the GitHub account existed; 3 commits by Erik in Bob's brain repo, 0 made with Bob</title></rect>
@@ -511,7 +511,7 @@
 <rect x="678" y="257" width="11" height="11" rx="2" fill="#2370cd"><title>225 on 2025-12-31</title></rect>
 <path d="M462.5 242V313" stroke="#f18a59" fill="none"/><text x="465.5" y="324" text-anchor="end" fill="#f2f2f2">always on 2025-09-01</text>
 <path d="M514.5 294V313" stroke="#f18a59" fill="none"/><text x="511.5" y="324" text-anchor="start" fill="#f2f2f2">own schedule 2025-10-03</text>
-<text x="2" y="344" fill="#f2f2f2"><tspan font-weight="bold">2026</tspan> · 495,511</text>
+<text x="2" y="344" fill="#f2f2f2"><tspan font-weight="bold">2026</tspan> · 496,309</text>
 <text x="2" y="356" fill="#b4b4b0">Jan</text>
 <rect x="2" y="412" width="11" height="11" rx="2" fill="#1757ac"><title>31 on 2026-01-01</title></rect>
 <rect x="2" y="425" width="11" height="11" rx="2" fill="#1757ac"><title>49 on 2026-01-02</title></rect>
@@ -875,43 +875,46 @@
 <rect x="652" y="386" width="11" height="11" rx="2" fill="#cce3fd"><title>3,863 on 2026-12-15</title></rect>
 <rect x="652" y="399" width="11" height="11" rx="2" fill="#cce3fd"><title>3,901 on 2026-12-16</title></rect>
 <rect x="652" y="412" width="11" height="11" rx="2" fill="#cce3fd"><title>3,190 on 2026-12-17</title></rect>
-<rect x="652" y="425" width="11" height="11" rx="2" fill="#cce3fd"><title>2,928 on 2026-12-18</title></rect>
-<rect x="652" y="438" width="11" height="11" rx="2" fill="#cce3fd"><title>3,515 on 2026-12-19</title></rect>
-<rect x="665" y="360" width="11" height="11" rx="2" fill="#cce3fd"><title>3,851 on 2026-12-20</title></rect>
+<rect x="652" y="425" width="11" height="11" rx="2" fill="#cce3fd"><title>2,929 on 2026-12-18</title></rect>
+<rect x="652" y="438" width="11" height="11" rx="2" fill="#cce3fd"><title>3,516 on 2026-12-19</title></rect>
+<rect x="665" y="360" width="11" height="11" rx="2" fill="#cce3fd"><title>3,822 on 2026-12-20</title></rect>
 <rect x="665" y="373" width="11" height="11" rx="2" fill="#cce3fd"><title>3,584 on 2026-12-21</title></rect>
 <rect x="665" y="386" width="11" height="11" rx="2" fill="#cce3fd"><title>3,799 on 2026-12-22</title></rect>
 <rect x="665" y="399" width="11" height="11" rx="2" fill="#cce3fd"><title>3,832 on 2026-12-23</title></rect>
 <rect x="665" y="412" width="11" height="11" rx="2" fill="#cce3fd"><title>5,359 on 2026-12-24</title></rect>
 <rect x="665" y="425" width="11" height="11" rx="2" fill="#cce3fd"><title>3,761 on 2026-12-25</title></rect>
 <rect x="665" y="438" width="11" height="11" rx="2" fill="#cce3fd"><title>4,716 on 2026-12-26</title></rect>
-<rect x="678" y="360" width="11" height="11" rx="2" fill="#cce3fd"><title>4,553 on 2026-12-27</title></rect>
+<rect x="678" y="360" width="11" height="11" rx="2" fill="#cce3fd"><title>4,551 on 2026-12-27</title></rect>
 <rect x="678" y="373" width="11" height="11" rx="2" fill="#cce3fd"><title>2,853 on 2026-12-28</title></rect>
 <rect x="678" y="386" width="11" height="11" rx="2" fill="#cce3fd"><title>4,903 on 2026-12-29</title></rect>
-<rect x="678" y="399" width="11" height="11" rx="2" fill="#cce3fd"><title>3,071 on 2026-12-30</title></rect>
-<rect x="678" y="412" width="11" height="11" rx="2" fill="#cce3fd"><title>1,655 on 2026-12-31</title></rect>
-<text x="2" y="491" fill="#b4b4b0">per day:</text>
-<rect x="52" y="482" width="11" height="11" rx="2" fill="#2d2d2d"/>
-<text x="67" y="491" fill="#b4b4b0">0</text>
-<rect x="110" y="482" width="11" height="11" rx="2" fill="#0e3d7e"/>
-<text x="125" y="491" fill="#b4b4b0">1+</text>
-<rect x="168" y="482" width="11" height="11" rx="2" fill="#1757ac"/>
-<text x="183" y="491" fill="#b4b4b0">10+</text>
-<rect x="226" y="482" width="11" height="11" rx="2" fill="#2370cd"/>
-<text x="241" y="491" fill="#b4b4b0">100+</text>
-<rect x="284" y="482" width="11" height="11" rx="2" fill="#519ced"/>
-<text x="299" y="491" fill="#b4b4b0">300+</text>
-<rect x="342" y="482" width="11" height="11" rx="2" fill="#84b9f3"/>
-<text x="357" y="491" fill="#b4b4b0">600+</text>
-<rect x="400" y="482" width="11" height="11" rx="2" fill="#cce3fd"/>
-<text x="415" y="491" fill="#b4b4b0">1,000+</text>
-<text x="2" y="509" fill="#b4b4b0">human-authored:</text>
-<path d="M113 500V511H102Z" fill="#1f5a29"/>
-<text x="117" y="509" fill="#b4b4b0">1+</text>
-<path d="M153 500V511H142Z" fill="#358a3a"/>
-<text x="157" y="509" fill="#b4b4b0">3+</text>
-<path d="M193 500V511H182Z" fill="#62b85a"/>
-<text x="197" y="509" fill="#b4b4b0">10+</text>
-<path d="M233 500V511H222Z" fill="#a6e096"/>
-<text x="237" y="509" fill="#b4b4b0">30+</text>
-<text x="268" y="509" fill="#b4b4b0">Erik's commits in Bob's brain repo, often made with Bob · not in the total</text>
+<rect x="678" y="399" width="11" height="11" rx="2" fill="#cce3fd"><title>3,070 on 2026-12-30</title></rect>
+<rect x="678" y="412" width="11" height="11" rx="2" fill="#cce3fd"><title>2,483 on 2026-12-31</title></rect>
+<text x="2" y="486" fill="#f2f2f2"><tspan font-weight="bold">2027</tspan> · 14</text>
+<text x="2" y="498" fill="#b4b4b0">Jan</text>
+<rect x="2" y="567" width="11" height="11" rx="2" fill="#1757ac"><title>14 on 2027-01-01</title></rect>
+<text x="2" y="633" fill="#b4b4b0">per day:</text>
+<rect x="52" y="624" width="11" height="11" rx="2" fill="#2d2d2d"/>
+<text x="67" y="633" fill="#b4b4b0">0</text>
+<rect x="110" y="624" width="11" height="11" rx="2" fill="#0e3d7e"/>
+<text x="125" y="633" fill="#b4b4b0">1+</text>
+<rect x="168" y="624" width="11" height="11" rx="2" fill="#1757ac"/>
+<text x="183" y="633" fill="#b4b4b0">10+</text>
+<rect x="226" y="624" width="11" height="11" rx="2" fill="#2370cd"/>
+<text x="241" y="633" fill="#b4b4b0">100+</text>
+<rect x="284" y="624" width="11" height="11" rx="2" fill="#519ced"/>
+<text x="299" y="633" fill="#b4b4b0">300+</text>
+<rect x="342" y="624" width="11" height="11" rx="2" fill="#84b9f3"/>
+<text x="357" y="633" fill="#b4b4b0">600+</text>
+<rect x="400" y="624" width="11" height="11" rx="2" fill="#cce3fd"/>
+<text x="415" y="633" fill="#b4b4b0">1,000+</text>
+<text x="2" y="651" fill="#b4b4b0">human-authored:</text>
+<path d="M113 642V653H102Z" fill="#1f5a29"/>
+<text x="117" y="651" fill="#b4b4b0">1+</text>
+<path d="M153 642V653H142Z" fill="#358a3a"/>
+<text x="157" y="651" fill="#b4b4b0">3+</text>
+<path d="M193 642V653H182Z" fill="#62b85a"/>
+<text x="197" y="651" fill="#b4b4b0">10+</text>
+<path d="M233 642V653H222Z" fill="#a6e096"/>
+<text x="237" y="651" fill="#b4b4b0">30+</text>
+<text x="268" y="651" fill="#b4b4b0">Erik's commits in Bob's brain repo, often made with Bob · not in the total</text>
 </svg>

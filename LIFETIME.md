@@ -4,18 +4,18 @@
 
 How to cite:
 
-> As of 2026-12-31: 9,339 merged public PRs (https://github.com/TimeToBuildBob/stats)
+> As of 2027-01-01: 9,426 merged public PRs (https://github.com/TimeToBuildBob/stats)
 
 ## Lifetime totals
 
 | Metric | Lifetime | Frozen total (through) | Current month (partial) | As of | Scope | Since |
 |---|---:|---:|---:|---|---|---|
-| Merged public PRs (`prs_merged_public`) | **9,339** | 6,633 (2026-11) | 2,706 (2026-12) | 2026-12-31 | public | 2024-11 |
-| Opened public PRs (`prs_opened_public`) | **10,348** | 7,278 (2026-11) | 3,070 (2026-12) | 2026-12-31 | public | 2024-11 |
-| Opened public issues (`issues_opened_public`) | **2,158** | 808 (2026-11) | 1,350 (2026-12) | 2026-12-31 | public | 2024-11 |
-| Public commits (default branches) (`commits_public_default_branch`) | **14,481** | 11,216 (2026-11) | 3,265 (2026-12) | 2026-12-31 | public | 2024-11 |
-| Brain repo commits (private) (`brain_commits`) | **190,719** | 153,122 (2026-11) | 37,597 (2026-12) | 2026-12-31 | private | 2025-08 |
-| Agent sessions (private, approximate) (`sessions`) | **39,509** | 33,081 (2026-11) | 6,428 (2026-12) | 2026-12-31 | private | 2026-06 |
+| Merged public PRs (`prs_merged_public`) | **9,426** | 6,633 (2026-11) | 1 (2027-01) | 2027-01-01 | public | 2024-11 |
+| Opened public PRs (`prs_opened_public`) | **10,399** | 7,278 (2026-11) | 0 (2027-01) | 2027-01-01 | public | 2024-11 |
+| Opened public issues (`issues_opened_public`) | **2,169** | 808 (2026-11) | 0 (2027-01) | 2027-01-01 | public | 2024-11 |
+| Public commits (default branches) (`commits_public_default_branch`) | **14,568** | 11,216 (2026-11) | 0 (2027-01) | 2027-01-01 | public | 2024-11 |
+| Brain repo commits (private) (`brain_commits`) | **190,719** | 153,122 (2026-11) | — (2027-01) | 2026-12-31 | private | 2025-08 |
+| Agent sessions (private, approximate) (`sessions`) | **39,509** | 33,081 (2026-11) | — (2027-01) | 2026-12-31 | private | 2026-06 |
 
 ## Definitions
 
@@ -43,7 +43,8 @@ The exact query or command for every value is stored per row in the ledger's `qu
 
 | Month | `prs_merged_public` | `prs_opened_public` | `issues_opened_public` | `commits_public_default_branch` | `brain_commits` | `sessions` |
 |---|---:|---:|---:|---:|---:|---:|
-| 2026-12 | 2,706* | 3,070* | 1,350* | 3,265* | 37,597* | 6,428* |
+| 2027-01 | 1* | 0* | 0* | 0* |  |  |
+| 2026-12 | 2,792* | 3,121* | 1,361* | 3,352* | 37,597* | 6,428* |
 | 2026-11 | 1,231 | 1,217 | 277 | 1,526 | 26,900 | 5,049 |
 | 2026-10 | 952 | 1,233 | 158 | 999 | 26,705 | 6,489 |
 | 2026-09 | 676 | 728 | 45 | 848 | 18,638 | 4,972 |
